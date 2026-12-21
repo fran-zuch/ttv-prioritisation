@@ -40,7 +40,7 @@ HAT-P-6b,"HAT P 6 b, HAT-P-6 b, HAT-P-6b",0,0,,,,False
 HAT-P-7b,"HAT P 7 b, HAT-P-7 b, HAT-P-7b",0,6,,,,False
 HAT-P-8b,"HAT P 8 b, HAT-P-8 b, HAT-P-8b",1,1,2026-04-00,The First Dedicated Survey of Atmospheric Escape from Planets Orbiting F Stars,2026AJ....171..257S,True
 HAT-P-9b,"HAT P 9 b, HAT-P-9 b, HAT-P-9b",0,0,,,,False
-HAT-P-11b,"HAT P 11 b, HAT-P-11 b, HAT-P-11b",2,20,2026-10-00,Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes,2026MNRAS.tmp.1897Z,True
+HAT-P-11b,"HAT P 11 b, HAT-P-11 b, HAT-P-11b",4,22,2027-01-00,Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes,2027MNRAS.554g2060Z,True
 HAT-P-12b,"HAT P 12 b, HAT-P-12 b, HAT-P-12b",7,10,2026-09-00,"Detection of CO2, CO, and H2O in the atmosphere of the warm sub-Saturn HAT-P-12b",2026epsc.conf..665C,True
 HAT-P-13b,"HAT P 13 b, HAT-P-13 b, HAT-P-13b",0,2,,,,False
 HAT-P-14b,"HAT P 14 b, HAT-P-14 b, HAT-P-14b",0,1,,,,False
@@ -61,12 +61,12 @@ HAT-P-28b,"HAT P 28 b, HAT-P-28 b, HAT-P-28b",0,0,,,,False
 HAT-P-29b,"HAT P 29 b, HAT-P-29 b, HAT-P-29b",0,0,,,,False
 HAT-P-30b,"HAT P 30 b, HAT-P-30 b, HAT-P-30b",1,2,2026-03-00,BOWIE-ALIGN: Sub-solar C/O ratio and metallicity atmosphere of the misaligned hot Jupiter HAT-P-30 b,2026MNRAS.546ag143C,True
 HAT-P-31b,"HAT P 31 b, HAT-P-31 b, HAT-P-31b",0,0,,,,False
-HAT-P-32b,"HAT P 32 b, HAT-P-32 b, HAT-P-32b",4,12,2026-11-00,Potential spectral markers of intrinsic magnetic fields of hot exoplanets in the UV range,2026arXiv261124811R,True
+HAT-P-32b,"HAT P 32 b, HAT-P-32 b, HAT-P-32b",5,13,2026-12-00,Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations,2026A&A...716A.102R,True
 HAT-P-33b,"HAT P 33 b, HAT-P-33 b, HAT-P-33b",0,0,,,,False
 HAT-P-34b,"HAT P 34 b, HAT-P-34 b, HAT-P-34b",0,0,,,,False
 HAT-P-35b,"HAT P 35 b, HAT-P-35 b, HAT-P-35b",0,0,,,,False
 HAT-P-36b,"HAT P 36 b, HAT-P-36 b, HAT-P-36b",2,2,2027-01-00,Atmospheric constraints and transit-timing variations of HAT-P-36 b over 14 years,2027MNRAS.554g2198J,True
-HAT-P-37b,"HAT P 37 b, HAT-P-37 b, HAT-P-37b",3,3,2026-02-00,Refining The Ephemerides of 6 Hot Jupiters Through Citizen Science: Results from a Course-Based Undergraduate Research Experience,2026AAS...24720801H,True
+HAT-P-37b,"HAT P 37 b, HAT-P-37 b, HAT-P-37b",3,3,2026-02-00,IDAstro: Collaborative Research and Outreach,2026AAS...24743123H,True
 HAT-P-38b,"HAT P 38 b, HAT-P-38 b, HAT-P-38b",0,0,,,,False
 HAT-P-39b,"HAT P 39 b, HAT-P-39 b, HAT-P-39b",0,0,,,,False
 HAT-P-40b,"HAT P 40 b, HAT-P-40 b, HAT-P-40b",0,0,,,,False
@@ -188,13 +188,13 @@ HD149026b,"HD149026 b, HD149026b",3,6,2026-06-00,Exploring atmospheric escape fr
 HD152843b,"HD152843 b, HD152843b",0,1,,,,False
 HD152843c,"HD152843 c, HD152843c",0,0,,,,False
 HD183579b,"HD183579 b, HD183579b",0,0,,,,False
-HD189733b,"HD189733 b, HD189733b",18,54,2027-01-00,BOWIE-ALIGN: insights into gas giant formation from the colours of aligned and misaligned hot Jupiters,2027MNRAS.554g1933K,True
+HD189733b,"HD189733 b, HD189733b",18,54,2027-01-00,Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes,2027MNRAS.554g2060Z,True
 HD191939b,"HD191939 b, HD191939b",0,0,,,,False
 HD191939c,"HD191939 c, HD191939c",0,0,,,,False
 HD191939d,"HD191939 d, HD191939d",0,0,,,,False
 HD202772Ab,HD202772Ab,0,1,,,,False
 HD207496b,"HD207496 b, HD207496b",1,3,2026-04-00,Core-Powered Mass-Loss of the Primary Atmospheres of Mini-Neptunes: Influence of Water Content in the Planet Interior and Evolution of the Host Star,2026SoSyR..60...23E,True
-HD209458b,"HD209458 b, HD209458b",18,56,2027-01-00,BOWIE-ALIGN: insights into gas giant formation from the colours of aligned and misaligned hot Jupiters,2027MNRAS.554g1933K,True
+HD209458b,"HD209458 b, HD209458b",18,56,2027-01-00,Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes,2027MNRAS.554g2060Z,True
 HD219134b,"HD219134 b, HD219134b",0,1,,,,False
 HD219666b,"HD219666 b, HD219666b",0,0,,,,False
 HD221416b,"HD221416 b, HD221416b",0,0,,,,False
@@ -211,9 +211,9 @@ HIP113103b,"HIP113103 b, HIP113103b",0,0,,,,False
 HIP113103c,"HIP113103 c, HIP113103c",0,0,,,,False
 HIP116454b,"HIP116454 b, HIP116454b",0,0,,,,False
 HR858b,"HR858 b, HR858b",0,0,,,,False
-K2-3b,"K2 3 b, K2-3 b, K2-3b",1,1,2026-09-00,Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO,2026arXiv260917792S,True
-K2-3c,"K2 3 c, K2-3 c, K2-3c",1,1,2026-09-00,Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO,2026arXiv260917792S,True
-K2-18b,"K2 18 b, K2-18 b, K2-18b",54,139,2026-11-00,Sea ice as an origin of life location for hycean and ocean worlds,2026MNRAS.553g1974B,True
+K2-3b,"K2 3 b, K2-3 b, K2-3b",2,2,2026-12-00,Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO,2026A&A...716L...9S,True
+K2-3c,"K2 3 c, K2-3 c, K2-3c",2,2,2026-12-00,Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO,2026A&A...716L...9S,True
+K2-18b,"K2 18 b, K2-18 b, K2-18b",55,140,2026-11-00,Sea ice as an origin of life location for hycean and ocean worlds,2026MNRAS.553g1974B,True
 K2-19b,"K2 19 b, K2-19 b, K2-19b",2,3,2026-09-00,First contact,2026epsc.conf.1334H,True
 K2-19c,"K2 19 c, K2-19 c, K2-19c",0,0,,,,False
 K2-21c,"K2 21 c, K2-21 c, K2-21c",0,0,,,,False
@@ -292,7 +292,7 @@ KELT-4Ab,"KELT 4Ab, KELT-4Ab",0,0,,,,False
 KELT-6b,"KELT 6 b, KELT-6 b, KELT-6b",0,0,,,,False
 KELT-7b,"KELT 7 b, KELT-7 b, KELT-7b",2,6,2026-07-00,Mitigating Charge Migration in JWST NIRISS Reveals That KELT-7 b is a Metal-enriched Ultra-hot Jupiter Orbiting a Young Metal-rich Star,2026arXiv260706708S,True
 KELT-8b,"KELT 8 b, KELT-8 b, KELT-8b",0,4,,,,False
-KELT-9b,"KELT 9 b, KELT-9 b, KELT-9b",10,33,2026-10-00,Sorting a mess: I. Addressing the velocity-axis correlation of cross-correlation functions: A census of atomic and ionised species in KELT-9b's atmosphere,2026A&A...714A.412B,True
+KELT-9b,"KELT 9 b, KELT-9 b, KELT-9b",10,33,2026-10-00,The atomic C/O ratio of KELT-9b,2026A&A...714A.378P,True
 KELT-10b,"KELT 10 b, KELT-10 b, KELT-10b",0,0,,,,False
 KELT-11b,"KELT 11 b, KELT-11 b, KELT-11b",0,3,,,,False
 KELT-12b,"KELT 12 b, KELT-12 b, KELT-12b",0,0,,,,False
@@ -315,9 +315,9 @@ KPS-1b,"KPS 1 b, KPS-1 b, KPS-1b",0,0,,,,False
 Kepler-5b,"Kepler 5 b, Kepler-5 b, Kepler-5b",0,1,,,,False
 Kepler-6b,"Kepler 6 b, Kepler-6 b, Kepler-6b",0,0,,,,False
 Kepler-7b,"Kepler 7 b, Kepler-7 b, Kepler-7b",0,3,,,,False
-Kepler-12b,"Kepler 12 b, Kepler-12 b, Kepler-12b",1,1,2026-11-00,JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b,2026arXiv261141912H,True
+Kepler-12b,"Kepler 12 b, Kepler-12 b, Kepler-12b",3,3,2026-12-00,JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b,2026ApJ..1013L..45H,True
 Kepler-14b,"Kepler 14 b, Kepler-14 b, Kepler-14b",0,0,,,,False
-Kepler-16b,"Kepler 16 b, Kepler-16 b, Kepler-16b",3,7,2026-12-00,Global N-body simulations of circumbinary planet formation around Kepler-16 and -34 analogues II: Exploring the planetesimal accretion scenario,2026arXiv261202214C,True
+Kepler-16b,"Kepler 16 b, Kepler-16 b, Kepler-16b",2,6,2026-12-00,Global N-body simulations of circumbinary planet formation around Kepler-16 and -34 analogues II: Exploring the planetesimal accretion scenario,2026MNRAS.tmp.2148C,True
 Kepler-17b,"Kepler 17 b, Kepler-17 b, Kepler-17b",0,1,,,,False
 Kepler-18c,"Kepler 18 c, Kepler-18 c, Kepler-18c",0,1,,,,False
 Kepler-18d,"Kepler 18 d, Kepler-18 d, Kepler-18d",0,0,,,,False
@@ -327,7 +327,7 @@ Kepler-76b,"Kepler 76 b, Kepler-76 b, Kepler-76b",0,0,,,,False
 Kepler-91b,"Kepler 91 b, Kepler-91 b, Kepler-91b",1,2,2026-02-00,Calculating Instellation of Exoplanets by Extended Sources using ExoHype,2026AAS...24711404C,True
 Kepler-105b,"Kepler 105 b, Kepler-105 b, Kepler-105b",0,1,,,,False
 Kepler-138b,"Kepler 138 b, Kepler-138 b, Kepler-138b",0,0,,,,False
-Kepler-396c,"Kepler 396 c, Kepler-396 c, Kepler-396c",1,1,2026-11-00,On the Existence of a Third Planet and an Apsidal Resonance Chain in the Kepler-396 System through TESS Data,2026arXiv261117667Y,True
+Kepler-396c,"Kepler 396 c, Kepler-396 c, Kepler-396c",2,2,2027-01-00,On the Existence of a Third Planet and an Apsidal Resonance Chain in the Kepler-396 System through TESS Data,2027AJ....173...15Y,True
 Kepler-411c,"Kepler 411 c, Kepler-411 c, Kepler-411c",0,0,,,,False
 Kepler-422b,"Kepler 422 b, Kepler-422 b, Kepler-422b",0,0,,,,False
 Kepler-435b,"Kepler 435 b, Kepler-435 b, Kepler-435b",0,0,,,,False
@@ -371,7 +371,7 @@ NGTS-12b,"NGTS 12 b, NGTS-12 b, NGTS-12b",0,0,,,,False
 NGTS-13b,"NGTS 13 b, NGTS-13 b, NGTS-13b",0,0,,,,False
 NGTS-24b,"NGTS 24 b, NGTS-24 b, NGTS-24b",0,0,,,,False
 PH2b,"PH2 b, PH2b",0,0,,,,False
-Qatar-1b,"Qatar 1 b, Qatar-1 b, Qatar-1b",3,9,2026-06-00,Transit Depth Variability and Observational Effects in the Hot Jupiter Qatar-1b,2026ASTCS..1100136K,True
+Qatar-1b,"Qatar 1 b, Qatar-1 b, Qatar-1b",3,9,2026-06-00,Investigating Transit Depth Variability in the Hot Jupiters TrES-2 b and Qatar-1 b Using Ground-Based Photometry,2026ASTCS..1100126R,True
 Qatar-2b,"Qatar 2 b, Qatar-2 b, Qatar-2b",0,1,,,,False
 Qatar-3b,"Qatar 3 b, Qatar-3 b, Qatar-3b",0,0,,,,False
 Qatar-4b,"Qatar 4 b, Qatar-4 b, Qatar-4b",2,4,2026-06-00,"Ephemeris Refinement for Qatar-4 b, HAT-P-18 b, and CoRoT-1 b with Small Telescope and TESS Observations",2026JAVSO..54...39H,True
@@ -384,8 +384,8 @@ Qatar-10b,"Qatar 10 b, Qatar-10 b, Qatar-10b",0,0,,,,False
 TIC237913194b,"TIC237913194 b, TIC237913194b",0,0,,,,False
 TIC257060897b,"TIC257060897 b, TIC257060897b",0,0,,,,False
 TOI-122b,"TOI 122 b, TOI-122 b, TOI-122b",0,0,,,,False
-TOI-125b,"TOI 125 b, TOI-125 b, TOI-125b",2,2,2026-12-00,Transit timing variations and a fourth sub-Neptune in the near-resonant system TOI-125,2026arXiv261202068N,True
-TOI-125c,"TOI 125 c, TOI-125 c, TOI-125c",2,2,2026-12-00,Transit timing variations and a fourth sub-Neptune in the near-resonant system TOI-125,2026arXiv261202068N,True
+TOI-125b,"TOI 125 b, TOI-125 b, TOI-125b",2,2,2026-12-00,JWST NIRSpec G395H Transmission Spectra of Two Similar Sub-Neptunes in the TOI-125 System,2026AJ....172..344C,True
+TOI-125c,"TOI 125 c, TOI-125 c, TOI-125c",2,2,2026-12-00,JWST NIRSpec G395H Transmission Spectra of Two Similar Sub-Neptunes in the TOI-125 System,2026AJ....172..344C,True
 TOI-139b,"TOI 139 b, TOI-139 b, TOI-139b",0,0,,,,False
 TOI-150.01,"TOI 150.01, TOI-150.01",0,0,,,,False
 TOI-157b,"TOI 157 b, TOI-157 b, TOI-157b",0,0,,,,False
@@ -499,7 +499,7 @@ TOI-1518b,"TOI 1518 b, TOI-1518 b, TOI-1518b",5,12,2026-12-00,High-Resolution Sp
 TOI-1601b,"TOI 1601 b, TOI-1601 b, TOI-1601b",0,0,,,,False
 TOI-1670c,"TOI 1670 c, TOI-1670 c, TOI-1670c",1,2,2026-10-00,Constraining the Planetary Obliquity Distribution of Warm Jupiters,2026AJ....172..224L,True
 TOI-1680b,"TOI 1680 b, TOI-1680 b, TOI-1680b",0,0,,,,False
-TOI-1685b,"TOI 1685 b, TOI-1685 b, TOI-1685b",5,12,2026-11-00,A Featureless JWST NIRISS/SOSS Spectrum Reveals No Primary Atmosphere on the Hot Super-Earth TOI-1685b and Suggests Sequestration of Light Elements in the Interior,2026arXiv261135331A,True
+TOI-1685b,"TOI 1685 b, TOI-1685 b, TOI-1685b",7,14,2026-12-00,"Data, code, and supplementary material for: The Rocky Planet Picture Show: Implementation of Surface Reflection and Emission in POSEIDON with Application to and Interpretation of JWST Data",2026zndo..24897583M,True
 TOI-1693b,"TOI 1693 b, TOI-1693 b, TOI-1693b",0,0,,,,False
 TOI-1694b,"TOI 1694 b, TOI-1694 b, TOI-1694b",1,2,2026-08-00,The GAPS programme at TNG: LXXIV. A reanalysis of the planetary systems TOI-1272 and TOI-1694 with HARPS-N and retraction of the planetary interpretation of TOI-1272 c,2026A&A...712A.147M,True
 TOI-1710b,"TOI 1710 b, TOI-1710 b, TOI-1710b",2,3,2026-07-00,POSEIDON. II. The Antialigned Orbit of the Warm Neptune TOI-1710 A b,2026ApJ..1005L..15E,True
@@ -523,7 +523,7 @@ TOI-2076b,"TOI 2076 b, TOI-2076 b, TOI-2076b",0,2,,,,False
 TOI-2076c,"TOI 2076 c, TOI-2076 c, TOI-2076c",0,0,,,,False
 TOI-2076d,"TOI 2076 d, TOI-2076 d, TOI-2076d",0,0,,,,False
 TOI-2081b,"TOI 2081 b, TOI-2081 b, TOI-2081b",0,0,,,,False
-TOI-2109b,"TOI 2109 b, TOI-2109 b, TOI-2109b",8,15,2026-11-00,A Possible Non-Transiting Companion in the TOI-2109 System Supported by Transit Timing Variations,2026arXiv261113505P,True
+TOI-2109b,"TOI 2109 b, TOI-2109 b, TOI-2109b",9,16,2027-01-00,A Possible Nontransiting Companion in the TOI-2109 System Supported by Transit-timing Variations,2027AJ....173...19P,True
 TOI-2136b,"TOI 2136 b, TOI-2136 b, TOI-2136b",2,2,2026-10-00,A search for helium in the atmospheres of three sub-Neptunes and a super-Earth around M-dwarfs,2026PASJ...78.1815K,True
 TOI-2145b,"TOI 2145 b, TOI-2145 b, TOI-2145b",0,1,,,,False
 TOI-2152Ab,"TOI 2152Ab, TOI-2152Ab",0,0,,,,False
@@ -593,11 +593,11 @@ TRAPPIST-1e,"TRAPPIST 1 e, TRAPPIST-1 e, TRAPPIST-1e",22,88,2026-12-00,Possible 
 TRAPPIST-1f,"TRAPPIST 1 f, TRAPPIST-1 f, TRAPPIST-1f",7,21,2026-10-00,Atmospheric Reconnaissance of TRAPPIST-1 f with JWST NIRISS SOSS: No Evidence for the Transit Light Source Effect,2026AJ....172..200L,True
 TRAPPIST-1g,"TRAPPIST 1 g, TRAPPIST-1 g, TRAPPIST-1g",0,3,,,,False
 TRAPPIST-1h,"TRAPPIST 1 h, TRAPPIST-1 h, TRAPPIST-1h",3,9,2026-12-00,Atmospheric Characterization of TRAPPIST-1 h and Its Active Host Star with JWST/NIRSpec-PRISM,2026AJ....172..347P,True
-TrES-1b,"TrES 1 b, TrES-1 b, TrES-1b",93,268,2026-12-00,Atmospheric Characterization of TRAPPIST-1 h and Its Active Host Star with JWST/NIRSpec-PRISM,2026AJ....172..347P,True
-TrES-2b,"TrES 2 b, TrES-2 b, TrES-2b",63,152,2026-12-00,Large-scale distribution of mass versus light in DESI DR1: a luminosity-weighted clustering search for the relative distribution of baryons and dark matter,2026arXiv261207674S,True
-TrES-3b,"TrES 3 b, TrES-3 b, TrES-3b",28,89,2026-10-00,Core-Collapse Supernovae from Single and Binary-Stripped Massive Stars - I. Explodability and Nucleosynthesis,2026arXiv261033954P,True
-TrES-4b,"TrES 4 b, TrES-4 b, TrES-4b",24,69,2026-12-00,Distinct thresholds for exterior wells and synchronized scalar clouds on Kerr,2026arXiv261212158C,True
-TrES-5b,"TrES 5 b, TrES-5 b, TrES-5b",17,53,2026-11-00,The latest candidate doomed worlds from SuPerPig and introducing the Transit Archive Project,2026DPS....5840111A,True
+TrES-1b,"TrES 1 b, TrES-1 b, TrES-1b",95,270,2026-12-00,Atmospheric Characterization of TRAPPIST-1 h and Its Active Host Star with JWST/NIRSpec-PRISM,2026AJ....172..347P,True
+TrES-2b,"TrES 2 b, TrES-2 b, TrES-2b",65,154,2026-12-00,A first look at the protoplanet WISPIT 2 b with VLTI/GRAVITY+,2026A&A...716A.130G,True
+TrES-3b,"TrES 3 b, TrES-3 b, TrES-3b",29,90,2026-12-00,Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO,2026A&A...716L...9S,True
+TrES-4b,"TrES 4 b, TrES-4 b, TrES-4b",24,69,2026-12-00,Optical stealth and spectroscopic sensitivity of minimally deformed Schwarzschild black holes sourced by scalar-vector fields,2026PDU....5402491A,True
+TrES-5b,"TrES 5 b, TrES-5 b, TrES-5b",20,57,2026-12-00,Wrong Period Detections in Gaia DR4 Astrometric Time Series: Anticipating Scanning-Law Aliases in Periodogram Searches for Astrometric Companions,2026arXiv261227324R,True
 V1298Taub,V1298Taub,0,0,,,,False
 V1298Tauc,V1298Tauc,0,0,,,,False
 V1298Taud,V1298Taud,0,0,,,,False
@@ -611,12 +611,12 @@ WASP-7b,"WASP 7 b, WASP-7 b, WASP-7b",0,0,,,,False
 WASP-8b,"WASP 8 b, WASP-8 b, WASP-8b",1,1,2026-02-00,Determining a Modern Value of the Orbital Period of WASP-8b Using TESS Data,2026AAS...24720806B,True
 WASP-10b,"WASP 10 b, WASP-10 b, WASP-10b",0,2,,,,False
 WASP-11b,"WASP 11 b, WASP-11 b, WASP-11b",2,3,2026-06-00,Investigation of Transit Timing and an Optical Transmission Spectrum of the Hot Jupiter WASP-11 b,2026AJ....171..334A,True
-WASP-12b,"WASP 12 b, WASP-12 b, WASP-12b",18,51,2026-12-00,Effect of tidal gravity and planetary rotation on the retrieved atmospheric abundances of close-in exoplanets,2026MNRAS.553g2126A,True
+WASP-12b,"WASP 12 b, WASP-12 b, WASP-12b",19,52,2027-01-00,Where Did the Angular Momentum Go? WASP-12 b May Have Circularized on a Retrograde Orbit,2027AJ....173...17Z,True
 WASP-13b,"WASP 13 b, WASP-13 b, WASP-13b",1,1,2026-12-00,The GAPS programme at TNG LXXXII. The first atmospheric investigation of the gas giant WASP-13 b at high resolution with GIARPS,2026MNRAS.553g1927S,True
 WASP-14b,"WASP 14 b, WASP-14 b, WASP-14b",0,1,,,,False
 WASP-15b,"WASP 15 b, WASP-15 b, WASP-15b",0,1,,,,False
 WASP-16b,"WASP 16 b, WASP-16 b, WASP-16b",0,0,,,,False
-WASP-17b,"WASP 17 b, WASP-17 b, WASP-17b",12,40,2026-10-00,A spatial map of the atmospheric limb of a hot Jupiter,2026NatAs.tmp..226A,True
+WASP-17b,"WASP 17 b, WASP-17 b, WASP-17b",14,42,2027-01-00,Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes,2027MNRAS.554g2060Z,True
 WASP-18b,"WASP 18 b, WASP-18 b, WASP-18b",10,21,2026-09-00,MHD atmospheric simulations of Hot Jupiters to study non-ideal effects and turbulence,2026epsc.conf..136S,True
 WASP-19b,"WASP 19 b, WASP-19 b, WASP-19b",7,17,2026-11-00,The latest candidate doomed worlds from SuPerPig and introducing the Transit Archive Project,2026DPS....5840111A,True
 WASP-20b,"WASP 20 b, WASP-20 b, WASP-20b",0,0,,,,False
@@ -630,13 +630,13 @@ WASP-28b,"WASP 28 b, WASP-28 b, WASP-28b",0,0,,,,False
 WASP-29b,"WASP 29 b, WASP-29 b, WASP-29b",0,0,,,,False
 WASP-31b,"WASP 31 b, WASP-31 b, WASP-31b",1,4,2026-04-00,Precise measurement of WASP-31 b's Rossiter-McLaughlin effect and characterization of the planet transmission spectra,2026A&A...708A.269S,True
 WASP-32b,"WASP 32 b, WASP-32 b, WASP-32b",0,0,,,,False
-WASP-33b,"WASP 33 b, WASP-33 b, WASP-33b",10,23,2026-11-00,No Evidence of Cold Trapping in the Dayside Atmosphere of WASP-33 b,2026arXiv261130136C,True
+WASP-33b,"WASP 33 b, WASP-33 b, WASP-33b",11,24,2026-12-00,Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations,2026A&A...716A.102R,True
 WASP-34b,"WASP 34 b, WASP-34 b, WASP-34b",1,1,2026-09-00,How does rotation rate influence the weather on hot Jupiters?,2026epsc.conf.1014E,True
 WASP-35b,"WASP 35 b, WASP-35 b, WASP-35b",0,2,,,,False
 WASP-36b,"WASP 36 b, WASP-36 b, WASP-36b",0,0,,,,False
 WASP-37b,"WASP 37 b, WASP-37 b, WASP-37b",0,0,,,,False
 WASP-38b,"WASP 38 b, WASP-38 b, WASP-38b",0,0,,,,False
-WASP-39b,"WASP 39 b, WASP-39 b, WASP-39b",32,103,2027-01-00,BOWIE-ALIGN: insights into gas giant formation from the colours of aligned and misaligned hot Jupiters,2027MNRAS.554g1933K,True
+WASP-39b,"WASP 39 b, WASP-39 b, WASP-39b",31,102,2027-01-00,BOWIE-ALIGN: insights into gas giant formation from the colours of aligned and misaligned hot Jupiters,2027MNRAS.554g1933K,True
 WASP-41b,"WASP 41 b, WASP-41 b, WASP-41b",0,0,,,,False
 WASP-42b,"WASP 42 b, WASP-42 b, WASP-42b",0,0,,,,False
 WASP-43b,"WASP 43 b, WASP-43 b, WASP-43b",7,34,2026-10-00,WASP-43b TESS Phase Curve Mapping: Evidence for a Hot Interior,2026AJ....172..216L,True
@@ -664,14 +664,14 @@ WASP-65b,"WASP 65 b, WASP-65 b, WASP-65b",0,0,,,,False
 WASP-66b,"WASP 66 b, WASP-66 b, WASP-66b",0,0,,,,False
 WASP-67b,"WASP 67 b, WASP-67 b, WASP-67b",0,0,,,,False
 WASP-68b,"WASP 68 b, WASP-68 b, WASP-68b",0,0,,,,False
-WASP-69b,"WASP 69 b, WASP-69 b, WASP-69b",12,44,2026-11-00,The tale of the three planets: 3D cloud feedback increases the spectral diversity of warm Jupiters,2026A&A...715A..67M,True
+WASP-69b,"WASP 69 b, WASP-69 b, WASP-69b",13,45,2027-01-00,NASA's Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections Under Imperfect Stellar Models,2027AJ....173...20K,True
 WASP-70Ab,"WASP 70Ab, WASP-70Ab",0,0,,,,False
 WASP-71b,"WASP 71 b, WASP-71 b, WASP-71b",0,0,,,,False
 WASP-72b,"WASP 72 b, WASP-72 b, WASP-72b",0,0,,,,False
 WASP-73b,"WASP 73 b, WASP-73 b, WASP-73b",0,0,,,,False
 WASP-74b,"WASP 74 b, WASP-74 b, WASP-74b",0,0,,,,False
 WASP-75b,"WASP 75 b, WASP-75 b, WASP-75b",0,0,,,,False
-WASP-76b,"WASP 76 b, WASP-76 b, WASP-76b",11,39,2026-12-00,Detection of Escaping Magnesium in the Upper Atmosphere of WASP-76b,2026AJ....172..328R,True
+WASP-76b,"WASP 76 b, WASP-76 b, WASP-76b",12,40,2026-12-00,Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations,2026A&A...716A..27S,True
 WASP-77Ab,"WASP 77Ab, WASP-77Ab",1,7,2026-11-00,"BeAR: The Bern Atmospheric Retrieval code - A GPU-accelerated framework for low-resolution, high-resolution, and joint retrievals of exoplanet atmospheres",2026arXiv261108489W,True
 WASP-78b,"WASP 78 b, WASP-78 b, WASP-78b",0,1,,,,False
 WASP-79b,"WASP 79 b, WASP-79 b, WASP-79b",1,1,2026-01-00,PLATOSpec: a precise spectrograph in support of space missions,2026MNRAS.545f1972K,True
@@ -688,7 +688,7 @@ WASP-90b,"WASP 90 b, WASP-90 b, WASP-90b",0,0,,,,False
 WASP-91b,"WASP 91 b, WASP-91 b, WASP-91b",0,1,,,,False
 WASP-92b,"WASP 92 b, WASP-92 b, WASP-92b",0,0,,,,False
 WASP-93b,"WASP 93 b, WASP-93 b, WASP-93b",1,1,2026-04-00,The First Dedicated Survey of Atmospheric Escape from Planets Orbiting F Stars,2026AJ....171..257S,True
-WASP-94Ab,"WASP 94Ab, WASP-94Ab",1,1,2026-09-00,Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum,2026arXiv260920923F,True
+WASP-94Ab,"WASP 94Ab, WASP-94Ab",2,2,2026-12-00,Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-averaged JWST Transmission Spectrum,2026ApJ..1013L..35F,True
 WASP-95b,"WASP 95 b, WASP-95 b, WASP-95b",0,0,,,,False
 WASP-96b,"WASP 96 b, WASP-96 b, WASP-96b",4,12,2026-08-00,An improved correction for 1/f noise in JWST time-series observations,2026SPIE14145E..3OC,True
 WASP-97b,"WASP 97 b, WASP-97 b, WASP-97b",0,0,,,,False
@@ -763,13 +763,13 @@ WASP-184b,"WASP 184 b, WASP-184 b, WASP-184b",0,0,,,,False
 WASP-185b,"WASP 185 b, WASP-185 b, WASP-185b",0,0,,,,False
 WASP-186b,"WASP 186 b, WASP-186 b, WASP-186b",0,0,,,,False
 WASP-187b,"WASP 187 b, WASP-187 b, WASP-187b",0,0,,,,False
-WASP-189b,"WASP 189 b, WASP-189 b, WASP-189b",6,23,2026-09-00,"Cross-correlation transmission spectroscopy of ultra-hot Jupiters WASP-189b, HAT-P-57b, KELT-17b, and KELT-21b with GIANO-B",2026A&A...713A..66M,True
+WASP-189b,"WASP 189 b, WASP-189 b, WASP-189b",6,22,2026-09-00,"Cross-correlation transmission spectroscopy of ultra-hot Jupiters WASP-189b, HAT-P-57b, KELT-17b, and KELT-21b with GIANO-B",2026A&A...713A..66M,True
 WASP-190b,"WASP 190 b, WASP-190 b, WASP-190b",0,0,,,,False
 WASP-192b,"WASP 192 b, WASP-192 b, WASP-192b",0,0,,,,False
 Wolf503b,"Wolf503 b, Wolf503b",0,0,,,,False
 XO-1b,"XO 1 b, XO-1 b, XO-1b",0,0,,,,False
 XO-2Nb,"XO 2Nb, XO-2Nb",0,1,,,,False
-XO-3b,"XO 3 b, XO-3 b, XO-3b",4,8,2026-06-00,The Near-UV Transit of XO-3 b,2026ASTCS..1100120C,True
+XO-3b,"XO 3 b, XO-3 b, XO-3b",4,8,2026-06-00,The Near-ultraviolet Transit of XO-3 b,2026AJ....171..370C,True
 XO-4b,"XO 4 b, XO-4 b, XO-4b",0,0,,,,False
 XO-5b,"XO 5 b, XO-5 b, XO-5b",0,0,,,,False
 XO-6b,"XO 6 b, XO-6 b, XO-6b",0,1,,,,False
